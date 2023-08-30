@@ -1,5 +1,10 @@
 This is the current step by step tutorial on how you add custom sprites to the randomizer program. 
 
+There is an older youtube video of how to port custom sprites, and how to color edit and make the .ips file for sharing that can be found https://www.youtube.com/watch?v=hIA7JsbGG-Q
+Check the videos description for another tutorial about NES palette swapping and color editing. 
+
+This step by step is the more detailed version of that video, with additional tools and information, including actually adding your creations into the randomizer. 
+
 # Table of Contents
      Helpful Programs
      Creating Custom Sprites
@@ -9,7 +14,7 @@ This is the current step by step tutorial on how you add custom sprites to the r
      Adding to the Randomizer Program
 
 # Helpful Programs
-      YYCHR
+      [YYCHR](https://www.romhacking.net/utilities/119/) 
       Capcom Sprite Assembler (CSA)
       flips
       FCEUX
@@ -23,6 +28,8 @@ Make sure to make backups of your base roms.
 - In the second instance, you will open the base game once again, to use for a reference while creating art. 
 
 - In the third instance, you will create your art, to copy paste to the first instance.
+
+ ** When creating graphics swaps for Mega Man, you might want to use Capcom Sprite Assembler(CSA) to help. CSA allows you to view Mega Man, and his animations. It also allows you a better idea of what colors to change Mega Man to. More on the usage of this in the Sprite Color Editing section. 
 
 # YYCHR Known Graphic Address Locations
 
@@ -349,7 +356,7 @@ Weapon Get Legs
 - Boss gate
 024210
 
-Menu Border?
+- Menu Border?
 024410
 
 - Castle
@@ -357,9 +364,44 @@ Menu Border?
 
 # Sprite Color Editing
 
+I want to start this section off by saying, the color editing can be tedious, as the addresses per item are not all known currently. This is very much a trial and error process, but it does work mostly with patience. I would also like to mention, for purposes of the randomizer, only palettes that are not randomized are worth going through this process for, or if you intend to have your .ips file used in the future with a rom hack of vanilla Mega Man 2.
+
+NES Color Palette Hex Values:
+
+![nes-color-palette](https://github.com/squid-man/MegaMan2Randomizer2/assets/70486726/c55e5425-04f4-4cf7-a0a5-92f0e36924f4)
+
+
+ ## In FCEUX
+  Open your edited rom. You will want to open the Hex Editor and the PPU viewer under the debug menu. 
+  ### Using the Hex Editor/PPU Viewer 
+        - go to the View menu and set it to ROM FILE
+        - use the PPU viewer to get a better understanding of the exact color palette in the base rom that you want to replace, by hovering over each palette and matching it to what is on the screen. To note each palette is separated to 4 colors.
+        - go to the Edit menu, and use the "Find" function to find your desired colors to edit.  (This can be a tedious process full of trial and error. Make sure to save as, make backups, revert when needed, ect. )
+        - Use the NES Color Palette Hex Values chart above to match what color values you desire and replace them in each spot you find. Again, This is full of trial and error to pinpoint the addresses you want. Use save states to find each instance of your edits, and play through the rom thoroughly to make sure you are replacing the right colors and you are not messing up anything else in the rom. To be certain, replace one palette at a time, save, reload the rom and find your edits. Rinse. Wash. Repeat.
+        - Save Rom as. Backup your work. 
+
+ ## Using Capcom Sprite Assembler (CSA)
+      Capcom Sprite Assembler is mostly used to pinpoint desired Mega Man palettes, and make small edits using color. You can also move the pieces that the assembler puts together, however this is VERY risky and can cause crashing in the game. To note, even swapping the colors in CSA, you will still need to go into the rom file using FCEUX and replace the colors in Hex using the process from above. CSA can be used in conjunction with YYCHR using a "reload" feature on both CSA and YYCHR to help create Mega Man Custom Sprites. 
+
+         - Open your edited rom.
+         - Select Mega Man 2 as the game you want to assemble
+         - Swap the colors to the desired color palettes (this will not save on your rom, but is used for reference while building custom sprites)
+         - Make edits as needed
+         - Check the "Animate" check box to see how your Custom Sprite will animate
+         - Save Rom as
+
+
 # Creating a .ips File
 
+ ## Using flips
+       Flips is a program that allows you to create .ips patches, or use .ips patches to patch roms. For the purposes of the randomizer we use it to create patches that can be added to the randomization.
+        - Open flips. Click on "Create patch"
+        - Select Original Unmodified rom. In this case, Mega Man 2.nes
+        - Select Edited rom.
+        - Save as YourCustomGraphicCreationName.ips
+
 # Adding to the Randomizer Program
+
 
 
 ***
