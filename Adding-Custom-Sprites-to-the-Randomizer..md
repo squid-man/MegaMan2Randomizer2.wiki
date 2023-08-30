@@ -404,7 +404,22 @@ NES Color Palette Hex Values:
 
 # Adding to the Randomizer Program
 
- ##Using Microsoft Visual Studio
+ To add to the randomizer program, a basic understanding of C# will help you go a long way. Microsoft Visual Studio helps, as it will allow you to create test builds to make sure your sprites are making it into randomization. The process here is a little different depending on what you are trying to add, but mostly overall the same. 
+
+## Section Overview
+   - Using Microsoft Visual Studio
+   - Adding Character Sprites
+   - Adding Hud Elements (Health and Weapon Energy bars)
+   - Adding Fonts 
+   - Adding Boss Sprites
+   - Adding Enemy Sprites
+   - Adding Environment Sprites
+   - Adding Menu and Transition Screens
+   - Adding Pickup Sprites (Item/Health Refills)
+   - Adding Weapon Sprites
+   
+
+ ### Using Microsoft Visual Studio
 
 Will update soon, but for now here are some of the basic paths in a .txt file
 
