@@ -6,6 +6,7 @@ Check the videos description for another tutorial about NES palette swapping and
 This step by step is the more detailed version of that video, with additional tools and information, including actually adding your creations into the randomizer. 
 
 # Table of Contents
+
      Helpful Programs
      Creating Custom Sprites 
      YYCHR Known Graphic Address Locations
@@ -14,11 +15,12 @@ This step by step is the more detailed version of that video, with additional to
      Adding to the Randomizer Program
 
 # Helpful Programs
-      [YYCHR] (https://www.romhacking.net/utilities/119/)
-      [Capcom Sprite Assembler (CSA)] (https://www.romhacking.net/utilities/983/) 
-      [flips] (https://www.smwcentral.net/?p=section&a=details&id=11474)
-      [FCEUX] (https://fceux.com/web/download.html)
-      [Microsoft Visual Studio] (https://visualstudio.microsoft.com/downloads/)
+
+      - [YYCHR] (https://www.romhacking.net/utilities/119/)
+      - [Capcom Sprite Assembler (CSA)] (https://www.romhacking.net/utilities/983/) 
+      - [flips] (https://www.smwcentral.net/?p=section&a=details&id=11474)
+      - [FCEUX] (https://fceux.com/web/download.html)
+      - [Microsoft Visual Studio] (https://visualstudio.microsoft.com/downloads/)
 
 # Creating Custom Sprites
 Make sure to make backups of your base roms.
@@ -374,9 +376,9 @@ NES Color Palette Hex Values:
  ## In FCEUX
   Open your edited rom. You will want to open the Hex Editor and the PPU viewer under the debug menu. 
   ### Using the Hex Editor/PPU Viewer 
-        - go to the View menu and set it to ROM FILE
-        - use the PPU viewer to get a better understanding of the exact color palette in the base rom that you want to replace, by hovering over each palette and matching it to what is on the screen. To note each palette is separated to 4 colors.
-        - go to the Edit menu, and use the "Find" function to find your desired colors to edit.  (This can be a tedious process full of trial and error. Make sure to save as, make backups, revert when needed, ect. )
+        - Go to the View menu and set it to ROM FILE
+        - Use the PPU viewer to get a better understanding of the exact color palette in the base rom that you want to replace, by hovering over each palette and matching it to what is on the screen. To note each palette is separated to 4 colors.
+        - Go to the Edit menu, and use the "Find" function to find your desired colors to edit.  (This can be a tedious process full of trial and error. Make sure to save as, make backups, revert when needed, ect. )
         - Use the NES Color Palette Hex Values chart above to match what color values you desire and replace them in each spot you find. Again, This is full of trial and error to pinpoint the addresses you want. Use save states to find each instance of your edits, and play through the rom thoroughly to make sure you are replacing the right colors and you are not messing up anything else in the rom. To be certain, replace one palette at a time, save, reload the rom and find your edits. Rinse. Wash. Repeat.
         - Save Rom as. Backup your work. 
 
@@ -402,6 +404,10 @@ NES Color Palette Hex Values:
 
 # Adding to the Randomizer Program
 
+Will update soon, but for now here are some of the basics in a .txt file
+
+[RandomizerEditingInstructions.txt](https://github.com/squid-man/MegaMan2Randomizer2/files/12471924/RandomizerEditingInstructions.txt)
 
 
-***
+
+
