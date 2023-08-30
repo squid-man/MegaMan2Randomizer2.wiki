@@ -404,7 +404,9 @@ NES Color Palette Hex Values:
 
 # Adding to the Randomizer Program
 
-Will update soon, but for now here are some of the basics in a .txt file
+ ##Using Microsoft Visual Studio
+
+Will update soon, but for now here are some of the basic paths in a .txt file
 
 [RandomizerEditingInstructions.txt](https://github.com/squid-man/MegaMan2Randomizer2/files/12471924/RandomizerEditingInstructions.txt)
 
