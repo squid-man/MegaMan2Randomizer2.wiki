@@ -7,18 +7,18 @@ This step by step is the more detailed version of that video, with additional to
 
 # Table of Contents
      Helpful Programs
-     Creating Custom Sprites
+     Creating Custom Sprites 
      YYCHR Known Graphic Address Locations
      Sprite Color Editing
      Creating a .ips File
      Adding to the Randomizer Program
 
 # Helpful Programs
-      [YYCHR](https://www.romhacking.net/utilities/119/) 
-      Capcom Sprite Assembler (CSA)
-      flips
-      FCEUX
-      Microsoft Visual Studio
+      [YYCHR](https://www.romhacking.net/utilities/119/)
+      [Capcom Sprite Assembler (CSA)] (https://www.romhacking.net/utilities/983/) 
+      [flips] (https://www.smwcentral.net/?p=section&a=details&id=11474)
+      [FCEUX] (https://fceux.com/web/download.html)
+      [Microsoft Visual Studio] (https://visualstudio.microsoft.com/downloads/)
 
 # Creating Custom Sprites
 Make sure to make backups of your base roms.
