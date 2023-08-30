@@ -14,7 +14,7 @@ This step by step is the more detailed version of that video, with additional to
      Adding to the Randomizer Program
 
 # Helpful Programs
-      [YYCHR](https://www.romhacking.net/utilities/119/)
+      [YYCHR] (https://www.romhacking.net/utilities/119/)
       [Capcom Sprite Assembler (CSA)] (https://www.romhacking.net/utilities/983/) 
       [flips] (https://www.smwcentral.net/?p=section&a=details&id=11474)
       [FCEUX] (https://fceux.com/web/download.html)
