@@ -413,9 +413,9 @@ Flips is a program that allows you to create .ips patches, or use .ips patches t
  To add to the randomizer program, a basic understanding of C# will help you go a long way. Microsoft Visual Studio helps, as it will allow you to create test builds to make sure your sprites are making it into randomization. The process here is a little different depending on what you are trying to add, but mostly overall the same. 
 
 ## Section Overview
-   - [Using Microsoft Visual Studio](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#using-microsoft-visual-studio)
-   - Adding Character Sprites
-   - Adding Hud Elements (Health and Weapon Energy bars)
+   - [Using Microsoft Visual Studio](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#using-microsoft-visual-studio-1)
+   - [Adding Character Sprites](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#adding-hud-elements-health-and-weapon-energy-bars-1)
+   - [Adding Hud Elements (Health and Weapon Energy bars)](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#adding-hud-elements-health-and-weapon-energy-bars-1)
    - Adding Fonts 
    - Adding Boss Sprites
    - Adding Enemy Sprites
@@ -426,9 +426,11 @@ Flips is a program that allows you to create .ips patches, or use .ips patches t
    
 Original Editing Instructions .txt File [RandomizerEditingInstructions.txt](https://github.com/squid-man/MegaMan2Randomizer2/files/12471924/RandomizerEditingInstructions.txt)
 
- ### Using Microsoft Visual Studio
+### Using Microsoft Visual Studio
 
 Will update soon, but for now here are some of the basic paths in a .txt file
+
+### Adding Character Sprites
 
 ### Adding Hud Elements (Health and Weapon Energy bars)
 
