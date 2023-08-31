@@ -414,7 +414,7 @@ Flips is a program that allows you to create .ips patches, or use .ips patches t
 
 ## Section Overview
    - [Using Microsoft Visual Studio](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#using-microsoft-visual-studio-1)
-   - [Adding Character Sprites](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#adding-hud-elements-health-and-weapon-energy-bars-1)
+   - [Adding Character Sprites](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#adding-character-sprites-1)
    - [Adding Hud Elements (Health and Weapon Energy bars)](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#adding-hud-elements-health-and-weapon-energy-bars-1)
    - Adding Fonts 
    - Adding Boss Sprites
