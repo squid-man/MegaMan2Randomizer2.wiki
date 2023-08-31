@@ -6,15 +6,15 @@ Check the videos description for another tutorial about NES palette swapping and
 This step by step is the more detailed version of that video, with additional tools and information, including actually adding your creations into the randomizer. 
 
 # Table of Contents
-[Helpful Programs](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#helpful-programs)
+### [Helpful Programs](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#helpful-programs)
 
-[Creating Custom Sprites](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer./_edit#creating-custom-sprites-1)
+### [Creating Custom Sprites](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#creating-custom-sprites)
 
-### Sprite Color Editing
+### [Sprite Color Editing](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#sprite-color-editing)
 
-### Creating a .ips File
+### [Creating a .ips File](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#creating-a-ips-file)
 
-### Adding to the Randomizer Program
+### [Adding to the Randomizer Program](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#adding-to-the-randomizer-program)
 
 # Helpful Programs
 
