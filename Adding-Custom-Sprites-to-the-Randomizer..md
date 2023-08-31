@@ -424,25 +424,24 @@ Flips is a program that allows you to create .ips patches, or use .ips patches t
    - Adding Pickup Sprites (Item/Health Refills)
    - Adding Weapon Sprites
    
+Original Editing Instructions .txt File [RandomizerEditingInstructions.txt](https://github.com/squid-man/MegaMan2Randomizer2/files/12471924/RandomizerEditingInstructions.txt)
 
  ### Using Microsoft Visual Studio
 
 Will update soon, but for now here are some of the basic paths in a .txt file
 
-[RandomizerEditingInstructions.txt](https://github.com/squid-man/MegaMan2Randomizer2/files/12471924/RandomizerEditingInstructions.txt)
+### Adding Hud Elements (Health and Weapon Energy bars)
 
-# Adding Hud Elements (Health and Weapon Energy bars)
+### Adding Fonts 
 
-# Adding Fonts 
+### Adding Boss Sprites
 
-# Adding Boss Sprites
+### Adding Enemy Sprites
 
-# Adding Enemy Sprites
+### Adding Environment Sprites
 
-# Adding Environment Sprites
+### Adding Menu and Transition Screens
 
-# Adding Menu and Transition Screens
+### Adding Pickup Sprites (Item/Health Refills)
 
-# Adding Pickup Sprites (Item/Health Refills)
-
-# Adding Weapon Sprites
+### Adding Weapon Sprites
