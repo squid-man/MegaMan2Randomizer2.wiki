@@ -379,41 +379,41 @@ NES Color Palette Hex Values:
 ![nes-color-palette](https://github.com/squid-man/MegaMan2Randomizer2/assets/70486726/c55e5425-04f4-4cf7-a0a5-92f0e36924f4)
 
 
- ## In FCEUX
-  Open your edited rom. You will want to open the Hex Editor and the PPU viewer under the debug menu. 
-  ### Using the Hex Editor/PPU Viewer 
-        - Go to the View menu and set it to ROM FILE
-        - Use the PPU viewer to get a better understanding of the exact color palette in the base rom that you want to replace, by hovering over each palette and matching it to what is on the screen. To note each palette is separated to 4 colors.
-        - Go to the Edit menu, and use the "Find" function to find your desired colors to edit.  (This can be a tedious process full of trial and error. Make sure to save as, make backups, revert when needed, ect. )
-        - Use the NES Color Palette Hex Values chart above to match what color values you desire and replace them in each spot you find. Again, This is full of trial and error to pinpoint the addresses you want. Use save states to find each instance of your edits, and play through the rom thoroughly to make sure you are replacing the right colors and you are not messing up anything else in the rom. To be certain, replace one palette at a time, save, reload the rom and find your edits. Rinse. Wash. Repeat.
-        - Save Rom as. Backup your work. 
+## In FCEUX
+Open your edited rom. You will want to open the Hex Editor and the PPU viewer under the debug menu. 
+### Using the Hex Editor/PPU Viewer 
+- Go to the View menu and set it to ROM FILE
+- Use the PPU viewer to get a better understanding of the exact color palette in the base rom that you want to replace, by hovering over each palette and matching it to what is on the screen. To note each palette is separated to 4 colors.
+- Go to the Edit menu, and use the "Find" function to find your desired colors to edit.  (This can be a tedious process full of trial and error. Make sure to save as, make backups, revert when needed, ect. )
+- Use the NES Color Palette Hex Values chart above to match what color values you desire and replace them in each spot you find. Again, This is full of trial and error to pinpoint the addresses you want. Use save states to find each instance of your edits, and play through the rom thoroughly to make sure you are replacing the right colors and you are not messing up anything else in the rom. To be certain, replace one palette at a time, save, reload the rom and find your edits. Rinse. Wash. Repeat.
+- Save Rom as. Backup your work. 
 
- ## Using Capcom Sprite Assembler (CSA)
-      Capcom Sprite Assembler is mostly used to pinpoint desired Mega Man palettes, and make small edits using color. You can also move the pieces that the assembler puts together, however this is VERY risky and can cause crashing in the game. To note, even swapping the colors in CSA, you will still need to go into the rom file using FCEUX and replace the colors in Hex using the process from above. CSA can be used in conjunction with YYCHR using a "reload" feature on both CSA and YYCHR to help create Mega Man Custom Sprites. 
+## Using Capcom Sprite Assembler (CSA)
+Capcom Sprite Assembler is mostly used to pinpoint desired Mega Man palettes, and make small edits using color. You can also move the pieces that the assembler puts together, however this is VERY risky and can cause crashing in the game. To note, even swapping the colors in CSA, you will still need to go into the rom file using FCEUX and replace the colors in Hex using the process from above. CSA can be used in conjunction with YYCHR using a "reload" feature on both CSA and YYCHR to help create Mega Man Custom Sprites. 
 
-         - Open your edited rom.
-         - Select Mega Man 2 as the game you want to assemble
-         - Swap the colors to the desired color palettes (this will not save on your rom, but is used for reference while building custom sprites)
-         - Make edits as needed
-         - Check the "Animate" check box to see how your Custom Sprite will animate
-         - Save Rom as
+- Open your edited rom.
+- Select Mega Man 2 as the game you want to assemble
+- Swap the colors to the desired color palettes (this will not save on your rom, but is used for reference while building custom sprites)
+- Make edits as needed
+- Check the "Animate" check box to see how your Custom Sprite will animate
+- Save Rom as
 
 
 # Creating a .ips File
 
- ## Using flips
-       Flips is a program that allows you to create .ips patches, or use .ips patches to patch roms. For the purposes of the randomizer we use it to create patches that can be added to the randomization.
-        - Open flips. Click on "Create patch"
-        - Select Original Unmodified rom. In this case, Mega Man 2.nes
-        - Select Edited rom.
-        - Save as YourCustomGraphicCreationName.ips
+## Using flips
+Flips is a program that allows you to create .ips patches, or use .ips patches to patch roms. For the purposes of the randomizer we use it to create patches that can be added to the randomization.
+- Open flips. Click on "Create patch"
+- Select Original Unmodified rom. In this case, Mega Man 2.nes
+- Select Edited rom.
+- Save as YourCustomGraphicCreationName.ips
 
 # Adding to the Randomizer Program
 
  To add to the randomizer program, a basic understanding of C# will help you go a long way. Microsoft Visual Studio helps, as it will allow you to create test builds to make sure your sprites are making it into randomization. The process here is a little different depending on what you are trying to add, but mostly overall the same. 
 
 ## Section Overview
-   - Using Microsoft Visual Studio
+   - [Using Microsoft Visual Studio](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#using-microsoft-visual-studio)
    - Adding Character Sprites
    - Adding Hud Elements (Health and Weapon Energy bars)
    - Adding Fonts 
@@ -431,6 +431,18 @@ Will update soon, but for now here are some of the basic paths in a .txt file
 
 [RandomizerEditingInstructions.txt](https://github.com/squid-man/MegaMan2Randomizer2/files/12471924/RandomizerEditingInstructions.txt)
 
+# Adding Hud Elements (Health and Weapon Energy bars)
 
+# Adding Fonts 
 
+# Adding Boss Sprites
 
+# Adding Enemy Sprites
+
+# Adding Environment Sprites
+
+# Adding Menu and Transition Screens
+
+# Adding Pickup Sprites (Item/Health Refills)
+
+# Adding Weapon Sprites
