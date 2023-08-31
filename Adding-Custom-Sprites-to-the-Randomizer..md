@@ -449,14 +449,49 @@ First of all, You are going to want to download/open the dev build of the random
 
 ### Adding Fonts 
 
+ - MM2RandoLib>Utilities>MiscHacks - add code (copy/paste/change)
+ - MM2RandoLib>Resources>SpritePatches>Font - add ips patch
+ - MM2RandoLib>Properties>FontSpriteResource.Designer.cs - add code (copy/paste/change)
+ - MM2RandoLib>Properties>FontSpriteResource.resx  - Add Resource -upload ips patch
+ - MM2RandoLib>Settings>Options>FontOption - add code (copy/paste/change)
+ - MM2RandoLib>Settings>RandomizationFlags.cs - adjusted BITS_PER_FLAG_CHARACTER ** This last step might not be necessary, However when I last added fonts I had to bump this number up by 1 to not run into build issues. 
+
 ### Adding Boss Sprites
+
+ - MM2RandoLib>Properties>BossSpriteResources.Designer.cs - add code (copy/paste/change)
+ - MM2RandoLib>Properties>BossSpriteResources.resx  - Add Resource -upload ips patch
+ - MM2RandoLib>Resources>SpritePatches>BossSpriteRandomizer.cs - add code (copy/paste/change)
 
 ### Adding Enemy Sprites
 
+ - MM2RandoLib>Properties>WeaponSpriteResources.Designer.cs - add code (copy/paste/change)
+ - MM2RandoLib>Properties>WeaponSpriteResources.resx  - Add Resource -upload ips patch
+ - MM2RandoLib>Resources>SpritePatches>WeaponSpriteRandomizer.cs - add code (copy/paste/change) 
+
 ### Adding Environment Sprites
+ 
+ - MM2RandoLib>Properties>EnvironmentSpriteResources.Designer.cs - add code (copy/paste/change)
+ - MM2RandoLib>Properties>EnvironmentSpriteResources.resx  - Add Resource -upload ips patch
+ - MM2RandoLib>Resources>SpritePatches>EnvironmentSpriteRandomizer.cs - add code (copy/paste/change)
+
+  To add NEW options, add to ENVIRONMENT_SPRITE_COLLECTION list at bottom
 
 ### Adding Menu and Transition Screens
 
+ - MM2RandoLib>Properties>MenuAndTransitionSpriteResources.Designer.cs - add code (copy/paste/change)
+ - MM2RandoLib>Properties>MenuAndTransitionSpriteResources.resx  - Add Resource -upload ips patch
+ - MM2RandoLib>Resources>SpritePatches>MenuAndTransitionScreenRandomizer.cs - add code (copy/paste/change)
+
+ To add NEW options Add to MENUS_AND_TRANSITION_SCREENS_SPRITE_COLLECTION list at bottom
+
 ### Adding Pickup Sprites (Item/Health Refills)
 
+ - MM2RandoLib>Properties>PickupSpriteResources.Designer.cs - add code (copy/paste/change)
+ - MM2RandoLib>Properties>PickupSpriteResources.resx  - Add Resource -upload ips patch
+ - MM2RandoLib>Resources>SpritePatches>PickupSpriteRandomizer.cs - add code (copy/paste/change)
+
 ### Adding Weapon Sprites
+
+ - MM2RandoLib>Properties>WeaponSpriteResources.Designer.cs - add code (copy/paste/change)
+ - MM2RandoLib>Properties>WeaponSpriteResources.resx  - Add Resource -upload ips patch
+ - MM2RandoLib>Resources>SpritePatches>WeaponSpriteRandomizer.cs - add code (copy/paste/change)
