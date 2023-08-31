@@ -6,21 +6,27 @@ Check the videos description for another tutorial about NES palette swapping and
 This step by step is the more detailed version of that video, with additional tools and information, including actually adding your creations into the randomizer. 
 
 # Table of Contents
+[Helpful Programs](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#helpful-programs)
 
-     Helpful Programs
-     Creating Custom Sprites 
-     YYCHR Known Graphic Address Locations
-     Sprite Color Editing
-     Creating a .ips File
-     Adding to the Randomizer Program
+[Creating Custom Sprites](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer./_edit#creating-custom-sprites-1)
+
+### Sprite Color Editing
+
+### Creating a .ips File
+
+### Adding to the Randomizer Program
 
 # Helpful Programs
 
-      - [YYCHR] (https://www.romhacking.net/utilities/119/)
-      - [Capcom Sprite Assembler (CSA)] (https://www.romhacking.net/utilities/983/) 
-      - [flips] (https://www.smwcentral.net/?p=section&a=details&id=11474)
-      - [FCEUX] (https://fceux.com/web/download.html)
-      - [Microsoft Visual Studio] (https://visualstudio.microsoft.com/downloads/)
+ [YYCHR](https://www.romhacking.net/utilities/119/)
+
+ [Capcom Sprite Assembler (CSA)](https://www.romhacking.net/utilities/983/) 
+
+ [flips](https://www.smwcentral.net/?p=section&a=details&id=11474)
+
+ [FCEUX](https://fceux.com/web/download.html)
+
+ [Microsoft Visual Studio](https://visualstudio.microsoft.com/downloads/)
 
 # Creating Custom Sprites
 Make sure to make backups of your base roms.
@@ -33,7 +39,7 @@ Make sure to make backups of your base roms.
 
  ** When creating graphics swaps for Mega Man, you might want to use Capcom Sprite Assembler(CSA) to help. CSA allows you to view Mega Man, and his animations. It also allows you a better idea of what colors to change Mega Man to. More on the usage of this in the Sprite Color Editing section. 
 
-# YYCHR Known Graphic Address Locations
+## YYCHR Known Graphic Address Locations
 
 [graphics_locations.txt](https://github.com/squid-man/MegaMan2Randomizer2/files/12471259/graphics_locations.txt)
 
