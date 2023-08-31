@@ -426,12 +426,26 @@ Flips is a program that allows you to create .ips patches, or use .ips patches t
 Original Editing Instructions .txt File [RandomizerEditingInstructions.txt](https://github.com/squid-man/MegaMan2Randomizer2/files/12471924/RandomizerEditingInstructions.txt)
 
 ### Using Microsoft Visual Studio
-
-Will update soon, but for now here are some of the basic paths in a .txt file
+First of all, You are going to want to download/open the dev build of the randomizer in visual studio. Once you do this You will want to set RandomizerHost.csproj to your startup item. This will be where you click to launch your build of the Randomizer. Using the Solution Explorer, you will want to navigate to what you are adding, and open the files.  You will copy/paste/change code as necessary to add in your creations. To note, You might not need to manually code everything, as some items when adding to the resource folders will code themselves. You will still need to manually add (copy/paste/change) to the randomization list, after you upload your file in most cases, so the randomizer will add your file into randomization.
 
 ### Adding Character Sprites
 
+ - MM2RandoLib>Utilities>MiscHacks - add code (copy/paste/change)
+ - MM2RandoLib>Resources>SpritePatches>Characters - add ips patch
+ - MM2RandoLib>Properties>PlayerCharacterResources.Designer.cs - add code (copy/paste/change)
+ - MM2RandoLib>Properties>PlayerCharacterResources.resx  - Add Resource -upload ips patch
+ - MM2RandoLib>Settings>Options>PlayerSpriteOption.cs
+ - Add PlayerCharacter_XXXXX.png to RandomizerHost>Assets>PlayerCharacterSpritePreview
+ - Adjust .png file to 168x168
+ - RandomizerHost>Views>MainWindow.axaml - add code (copy/paste/change)
+ - RandomizerHost>RandomizerHost.csproj - add code (copy/paste/change)
+
 ### Adding Hud Elements (Health and Weapon Energy bars)
+ - MM2RandoLib>Utilities>MiscHacks - add code (copy/paste/change)
+ - MM2RandoLib>Resources>SpritePatches>HudElements - add ips patch
+ - MM2RandoLib>Properties>HudElementResources.Designer.cs - add code (copy/paste/change)
+ - MM2RandoLib>Properties>HudElementResources.resx  - Add Resource -upload ips patch
+ - MM2RandoLib>Settings>Options>HudElementOption - add code (copy/paste/change)
 
 ### Adding Fonts 
 
