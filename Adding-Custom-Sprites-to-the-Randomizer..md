@@ -40,11 +40,10 @@ Make sure to make backups of your base roms.
  ** When creating graphics swaps for Mega Man, you might want to use Capcom Sprite Assembler(CSA) to help. CSA allows you to view Mega Man, and his animations. It also allows you a better idea of what colors to change Mega Man to. More on the usage of this in the Sprite Color Editing section. 
 
 ## YYCHR Known Graphic Address Locations
+These Graphics Address Locations will be found in the bottom left corner of YYCHR. This list helps find Graphic locations to edit.
 
+Original File:
 [graphics_locations.txt](https://github.com/squid-man/MegaMan2Randomizer2/files/12471259/graphics_locations.txt)
-
-
-
 
 
 - Mega Man Weapon Get
@@ -413,16 +412,16 @@ Flips is a program that allows you to create .ips patches, or use .ips patches t
  To add to the randomizer program, a basic understanding of C# will help you go a long way. Microsoft Visual Studio helps, as it will allow you to create test builds to make sure your sprites are making it into randomization. The process here is a little different depending on what you are trying to add, but mostly overall the same. 
 
 ## Section Overview
-   - [Using Microsoft Visual Studio](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#using-microsoft-visual-studio-1)
-   - [Adding Character Sprites](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#adding-character-sprites-1)
-   - [Adding Hud Elements (Health and Weapon Energy bars)](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#adding-hud-elements-health-and-weapon-energy-bars-1)
-   - Adding Fonts 
-   - Adding Boss Sprites
-   - Adding Enemy Sprites
-   - Adding Environment Sprites
-   - Adding Menu and Transition Screens
-   - Adding Pickup Sprites (Item/Health Refills)
-   - Adding Weapon Sprites
+   - [Using Microsoft Visual Studio](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#using-microsoft-visual-studio)
+   - [Adding Character Sprites](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#adding-character-sprites)
+   - [Adding Hud Elements (Health and Weapon Energy bars)](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#adding-hud-elements-health-and-weapon-energy-bars)
+   - [Adding Fonts](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#adding-fonts)
+   - [Adding Boss Sprites](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#adding-boss-sprites)
+   - [Adding Enemy Sprites](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#adding-enemy-sprites)
+   - [Adding Environment Sprites](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#adding-environment-sprites)
+   - [Adding Menu and Transition Screens](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#adding-menu-and-transition-screens)
+   - [Adding Pickup Sprites (Item/Health Refills)](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#adding-pickup-sprites-itemhealth-refills)
+   - [Adding Weapon Sprites](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#adding-weapon-sprites)
    
 Original Editing Instructions .txt File [RandomizerEditingInstructions.txt](https://github.com/squid-man/MegaMan2Randomizer2/files/12471924/RandomizerEditingInstructions.txt)
 
