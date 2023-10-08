@@ -464,9 +464,9 @@ First of all, You are going to want to download/open the dev build of the random
 
 ### Adding Enemy Sprites
 
- - MM2RandoLib>Properties>WeaponSpriteResources.Designer.cs - add code (copy/paste/change)
- - MM2RandoLib>Properties>WeaponSpriteResources.resx  - Add Resource -upload ips patch
- - MM2RandoLib>Resources>SpritePatches>WeaponSpriteRandomizer.cs - add code (copy/paste/change) 
+ - MM2RandoLib>Properties>EnemySpriteResources.Designer.cs - add code (copy/paste/change)
+ - MM2RandoLib>Properties>EnemySpriteResources.resx  - Add Resource -upload ips patch
+ - MM2RandoLib>Resources>SpritePatches>EnemySpriteRandomizer.cs - add code (copy/paste/change) 
 
 ### Adding Environment Sprites
  
