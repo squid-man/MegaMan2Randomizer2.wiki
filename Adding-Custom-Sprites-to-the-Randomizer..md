@@ -411,6 +411,10 @@ Flips is a program that allows you to create .ips patches, or use .ips patches t
 
  To add to the randomizer program, a basic understanding of C# will help you go a long way. Microsoft Visual Studio helps, as it will allow you to create test builds to make sure your sprites are making it into randomization. The process here is a little different depending on what you are trying to add, but mostly overall the same. 
 
+Here is a youtube video tutorial I made roughly going over the process https://www.youtube.com/watch?v=X1SKigq9V2c
+
+ 
+
 ## Section Overview
    - [Using Microsoft Visual Studio](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#using-microsoft-visual-studio)
    - [Adding Character Sprites](https://github.com/squid-man/MegaMan2Randomizer2/wiki/Adding-Custom-Sprites-to-the-Randomizer.#adding-character-sprites)
