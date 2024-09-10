@@ -430,7 +430,24 @@ Here is a youtube video tutorial I made roughly going over the process https://w
 Original Editing Instructions .txt File [RandomizerEditingInstructions.txt](https://github.com/squid-man/MegaMan2Randomizer2/files/12471924/RandomizerEditingInstructions.txt)
 
 ### Using Microsoft Visual Studio
-First of all, You are going to want to download/open the dev build of the randomizer in visual studio. Once you do this You will want to set RandomizerHost.csproj to your startup item. This will be where you click to launch your build of the Randomizer. Using the Solution Explorer, you will want to navigate to what you are adding, and open the files.  You will copy/paste/change code as necessary to add in your creations. To note, You might not need to manually code everything, as some items when adding to the resource folders will code themselves. You will still need to manually add (copy/paste/change) to the randomization list, after you upload your file in most cases, so the randomizer will add your file into randomization.
+First of all, You are going to want to download/open the dev build of the randomizer in visual studio.
+![1](https://github.com/user-attachments/assets/b935208c-e120-4c60-a301-15adb931b432)
+![2](https://github.com/user-attachments/assets/97e29178-a9c1-4266-8692-caa90c7ae476)
+![3](https://github.com/user-attachments/assets/0487cc82-444d-4540-9cac-a9187826d090)
+
+Once you do this You will want to set RandomizerHost.csproj to your startup item.  This will be where you click to launch your build of the Randomizer for testing.
+![4](https://github.com/user-attachments/assets/20861d8e-7e42-4e22-80ec-e7898966fd69)
+
+You might have to set it by "configuring startup project" the first time.
+![5](https://github.com/user-attachments/assets/93811a33-973e-4997-97c9-5f03ce868c1e)
+
+To do this, click the dropdown menu on the side of the button
+![6](https://github.com/user-attachments/assets/b56cc341-6a71-4ee9-bf7a-44034ddc8c56)
+
+To note, I usually rebuild when adding new code before launching to help refresh all the newly added code
+![7](https://github.com/user-attachments/assets/72210118-acfa-4154-a944-c995968962a2)
+
+Using the Solution Explorer, you will want to navigate to what you are adding, and open the files.  You will copy/paste/change code as necessary to add in your creations. To note, You might not need to manually code everything, as some items when adding to the resource folders will code themselves. You will still need to manually add (copy/paste/change) to the randomization list, after you upload your file in most cases, so the randomizer will add your file into randomization.
 
 ### Adding Character Sprites
 
