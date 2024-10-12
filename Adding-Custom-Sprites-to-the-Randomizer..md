@@ -451,13 +451,20 @@ Using the Solution Explorer, you will want to navigate to what you are adding, a
 
 ### Adding Character Sprites
 
- - MM2RandoLib>Utilities>MiscHacks - add code (copy/paste/change)
  - MM2RandoLib>Resources>SpritePatches>Characters - add ips patch
- - MM2RandoLib>Properties>PlayerCharacterResources.Designer.cs - add code (copy/paste/change)
- - MM2RandoLib>Properties>PlayerCharacterResources.resx  - Add Resource -upload ips patch
- - MM2RandoLib>Settings>Options>PlayerSpriteOption.cs
+![RandoEditInstructions](https://github.com/user-attachments/assets/fe6b2911-8e59-4445-8af1-e504f26753ad)
+
+ - MM2RandoLib>MM2RandoLib.csproj - add code (copy/paste/change)
+![Character1](https://github.com/user-attachments/assets/a23ee51a-7cc9-4a1a-b5db-4f622a85890a)
+
+ - MM2RandoLib>Settings>Options>PlayerSpriteOption.cs - add code (copy/paste/change)
+![Character2](https://github.com/user-attachments/assets/295a22f3-d6df-4b74-a0de-dcf22ff37c57)
+
+
+
+
  - Add PlayerCharacter_XXXXX.png to RandomizerHost>Assets>PlayerCharacterSpritePreview
- - Adjust .png file to 168x168
+ - Adjust .png file to 168x168 
  - RandomizerHost>Views>MainWindow.axaml - add code (copy/paste/change)
  - RandomizerHost>RandomizerHost.csproj - add code (copy/paste/change)
 
