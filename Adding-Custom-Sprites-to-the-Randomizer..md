@@ -460,13 +460,15 @@ Using the Solution Explorer, you will want to navigate to what you are adding, a
  - MM2RandoLib>Settings>Options>PlayerSpriteOption.cs - add code (copy/paste/change)
 ![Character2](https://github.com/user-attachments/assets/295a22f3-d6df-4b74-a0de-dcf22ff37c57)
 
-
-
-
  - Add PlayerCharacter_XXXXX.png to RandomizerHost>Assets>PlayerCharacterSpritePreview
- - Adjust .png file to 168x168 
- - RandomizerHost>Views>MainWindow.axaml - add code (copy/paste/change)
+![RandoEditInstructions2](https://github.com/user-attachments/assets/42087b9b-82d9-4c34-99ad-ef64d05fc5c7)
+
+ - Adjust .png file to 168x168 (using a photo editing program)
+![Character3](https://github.com/user-attachments/assets/c0ed40d7-0ce8-485e-b515-cae7284c2d2d)
+
  - RandomizerHost>RandomizerHost.csproj - add code (copy/paste/change)
+![image](https://github.com/user-attachments/assets/41ec39b6-ed82-4d9a-90df-d7d3511e1a65)
+
 
 ### Adding Hud Elements (Health and Weapon Energy bars)
  - MM2RandoLib>Utilities>MiscHacks - add code (copy/paste/change)
