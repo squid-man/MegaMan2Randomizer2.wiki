@@ -491,47 +491,60 @@ The Following sections should all be the same process, with different paths
 ### Adding Boss Sprites
  - MM2RandoLib>Resources>SpritePatches>Bosses - add ips patch
  - MM2RandoLib>MM2RandoLib.csproj - add embedded resource code (copy/paste/change)
+
+Example:
 ![Bosses](https://github.com/user-attachments/assets/7ff1e4bb-acf1-48fe-a8c6-0d17273d51fa)
-should be in a format similar to the picture above
+
 
 ### Adding Enemy Sprites
 
  - MM2RandoLib>Resources>SpritePatches>Enemies - add ips patch
  - MM2RandoLib>MM2RandoLib.csproj - add embedded resource code (copy/paste/change)
+
+Example:
 ![Enemies](https://github.com/user-attachments/assets/1bd67e68-dee6-4955-818c-dc4a0eca461f)
-should be in a format similar to the picture above
+
 
 ### Adding Environment Sprites
  
  - MM2RandoLib>Resources>SpritePatches>Environment - add ips patch
  - MM2RandoLib>MM2RandoLib.csproj - add embedded resource code (copy/paste/change)
+
+Example:
 ![Environment](https://github.com/user-attachments/assets/5266d151-5b65-47c1-8d75-d54e1423e6bc)
-should be in a format similar to the picture above
+
 
 ### Adding Menu and Transition Screens
 
  - MM2RandoLib>Resources>SpritePatches>MenuAndTransitionScreens - add ips patch
  - MM2RandoLib>MM2RandoLib.csproj - add embedded resource code (copy/paste/change)
+
+Example:
 ![Menus](https://github.com/user-attachments/assets/323f92d6-f369-4e36-a047-782ff3762b8d)
-should be in a format similar to the picture above
+
 
 ### Adding Other Sprites
 
  - MM2RandoLib>Resources>SpritePatches>Other - add ips patch
  - MM2RandoLib>MM2RandoLib.csproj - add embedded resource code (copy/paste/change)
+
+Example:
 ![Other](https://github.com/user-attachments/assets/de32ca8c-3d06-40ac-8b96-19f4ac06ff80)
-should be in a format similar to the picture above
+
 
 ### Adding Pickup Sprites (Item/Health Refills)
 
  - MM2RandoLib>Resources>SpritePatches>Pickups - add ips patch
  - MM2RandoLib>MM2RandoLib.csproj - add embedded resource code (copy/paste/change)
+
+Example:
 ![Pickups](https://github.com/user-attachments/assets/a6cf8a6d-6605-4390-bc77-bb4614f22943)
-should be in a format similar to the picture above
+
 
 ### Adding Weapon Sprites
 
  - MM2RandoLib>Resources>SpritePatches>Weapons - add ips patch
  - MM2RandoLib>MM2RandoLib.csproj - add embedded resource code (copy/paste/change)
+
+Example:
 ![Weapons](https://github.com/user-attachments/assets/eb034cbb-e3b4-41d0-a591-421641ed639f)
-should be in a format similar to the picture above
