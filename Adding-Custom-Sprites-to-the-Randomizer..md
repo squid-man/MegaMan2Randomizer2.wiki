@@ -531,7 +531,7 @@ EmbeddedResource Include="Resources\SpritePatches\Bosses\AirMan\AirMan_Example.i
  - MM2RandoLib>Resources>SpritePatches>Enemies - add ips patch
  - MM2RandoLib>MM2RandoLib.csproj - add "None Remove" code (copy/paste/change)
 
-<None Remove="Resources\SpritePatches\Enemies\FlyBoy\FlyBoy_Example.ips" />
+None Remove="Resources\SpritePatches\Enemies\FlyBoy\FlyBoy_Example.ips" /
 ![Enemies](https://github.com/user-attachments/assets/1bd67e68-dee6-4955-818c-dc4a0eca461f)
 
 - MM2RandoLib>MM2RandoLib.csproj - add "Embedded Resource" code (copy/paste/change)
@@ -590,12 +590,12 @@ EmbeddedResource Include="Resources\SpritePatches\Other\Example.ips" /
  - MM2RandoLib>Resources>SpritePatches>Pickups - add ips patch
  - MM2RandoLib>MM2RandoLib.csproj - add "None Remove" code (copy/paste/change)
 
-None Remove="Resources\SpritePatches\Pickups\HealthAndWeaponEnergy\HealthAndWeaponEnergy_Example.ips" /
+None Remove="Resources\SpritePatches\Pickups\ETank\ETank_Example.ips" /
 ![Pickups](https://github.com/user-attachments/assets/a6cf8a6d-6605-4390-bc77-bb4614f22943)
 
  - MM2RandoLib>MM2RandoLib.csproj - add "Embedded Resource" code (copy/paste/change)
 
-EmbeddedResource Include="Resources\SpritePatches\Pickups\HealthAndWeaponEnergy\HealthAndWeaponEnergy_Example.ips" /
+EmbeddedResource Include="Resources\SpritePatches\Pickups\ETank\ETank_Example.ips" /
 ![image](https://github.com/user-attachments/assets/c1ffdeff-d2a4-4ab2-bd5c-0c2cd91714e2)
 
 
