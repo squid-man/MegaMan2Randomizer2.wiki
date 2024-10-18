@@ -457,7 +457,7 @@ Using the Solution Explorer, you will want to navigate to what you are adding, a
  - MM2RandoLib>MM2RandoLib.csproj - add "None Remove" code (copy/paste/change)
 
  None Remove="Resources\SpritePatches\Characters\Example\PlayerCharacter_Example.ips" /
-![Character1](https://github.com/user-attachments/assets/a23ee51a-7cc9-4a1a-b5db-4f622a85890a)
+![image](https://github.com/user-attachments/assets/bf00377f-5eba-4d5c-aab7-708ba1b2e8dd)
 
 - MM2RandoLib>MM2RandoLib.csproj - add "Embedded Resource" code (copy/paste/change)
 
@@ -498,10 +498,11 @@ The Following sections should all be the same process, with different paths
 
 ### Adding Boss Sprites
  - MM2RandoLib>Resources>SpritePatches>Bosses - add ips patch
- - MM2RandoLib>MM2RandoLib.csproj - add code (copy/paste/change)
-
-
+ - MM2RandoLib>MM2RandoLib.csproj - add "None Remove" code (copy/paste/change)
 ![Bosses](https://github.com/user-attachments/assets/7ff1e4bb-acf1-48fe-a8c6-0d17273d51fa)
+ - MM2RandoLib>MM2RandoLib.csproj - add "Embedded Resource" code (copy/paste/change)
+![image](https://github.com/user-attachments/assets/1b461469-e4d6-49f8-9f35-a173ffdfbecc)
+
 
 
 ### Adding Enemy Sprites
