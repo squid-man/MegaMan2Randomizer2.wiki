@@ -481,9 +481,11 @@ EmbeddedResource Include="Resources\SpritePatches\Characters\Example\PlayerChara
  
  - MM2RandoLib>Resources>SpritePatches>HudElements - add ips patch
  - MM2RandoLib>MM2RandoLib.csproj - add "None Remove" code (copy/paste/change)
+None Remove="Resources\SpritePatches\HudElements\HudElements_Example.ips" /
 ![image](https://github.com/user-attachments/assets/24298422-e46f-4470-8a9b-08a1f937e1fa)
 
  - MM2RandoLib>MM2RandoLib.csproj - add "Embedded Resource" code (copy/paste/change)
+EmbeddedResource Include="Resources\SpritePatches\HudElements\HudElements_Batman.ips" /
 ![image](https://github.com/user-attachments/assets/7c9ed4e8-9b57-4a9c-adc9-7da9a3ee7fa6)
 
  - MM2RandoLib>Settings>Options>HudElementOption - add code (copy/paste/change)
@@ -494,8 +496,11 @@ EmbeddedResource Include="Resources\SpritePatches\Characters\Example\PlayerChara
 
  - MM2RandoLib>Resources>SpritePatches>Fonts - add ips patch
  - MM2RandoLib>MM2RandoLib.csproj - add "None Remove" code (copy/paste/change)
+None Remove="Resources\SpritePatches\Fonts\Font_Example.ips" />
+![image](https://github.com/user-attachments/assets/5d0335a4-9063-4263-8690-780fe5f373cb)
 
  - MM2RandoLib>MM2RandoLib.csproj - add "Embedded Resource" code (copy/paste/change)
+EmbeddedResource Include="Resources\SpritePatches\Fonts\Font_Example.ips" /
 ![image](https://github.com/user-attachments/assets/a4543f07-c178-41a6-a4d8-55ac1112179d)
 
  - MM2RandoLib>Settings>Options>FontOption - add code (copy/paste/change)
@@ -507,9 +512,11 @@ The Following sections should all be the same process, with different paths
 ### Adding Boss Sprites
  - MM2RandoLib>Resources>SpritePatches>Bosses - add ips patch
  - MM2RandoLib>MM2RandoLib.csproj - add "None Remove" code (copy/paste/change)
+None Remove="Resources\SpritePatches\Bosses\AirMan\AirMan_Example.ips" /
 ![Bosses](https://github.com/user-attachments/assets/7ff1e4bb-acf1-48fe-a8c6-0d17273d51fa)
 
  - MM2RandoLib>MM2RandoLib.csproj - add "Embedded Resource" code (copy/paste/change)
+EmbeddedResource Include="Resources\SpritePatches\Bosses\AirMan\AirMan_Example.ips" /
 ![image](https://github.com/user-attachments/assets/1b461469-e4d6-49f8-9f35-a173ffdfbecc)
 
 
@@ -517,9 +524,11 @@ The Following sections should all be the same process, with different paths
 
  - MM2RandoLib>Resources>SpritePatches>Enemies - add ips patch
  - MM2RandoLib>MM2RandoLib.csproj - add "None Remove" code (copy/paste/change)
+<None Remove="Resources\SpritePatches\Enemies\FlyBoy\FlyBoy_Example.ips" />
 ![Enemies](https://github.com/user-attachments/assets/1bd67e68-dee6-4955-818c-dc4a0eca461f)
 
 - MM2RandoLib>MM2RandoLib.csproj - add "Embedded Resource" code (copy/paste/change)
+EmbeddedResource Include="Resources\SpritePatches\Enemies\FlyBoy\FlyBoy_Example.ips" /
 ![image](https://github.com/user-attachments/assets/adfa0500-226e-4900-b55f-89517b7c6639)
 
 
@@ -527,9 +536,11 @@ The Following sections should all be the same process, with different paths
  
  - MM2RandoLib>Resources>SpritePatches>Environment - add ips patch
  - MM2RandoLib>MM2RandoLib.csproj - add "None Remove" code (copy/paste/change)
+None Remove="Resources\SpritePatches\Environment\BossDoors\BossDoors_Example.ips" /
 ![Environment](https://github.com/user-attachments/assets/5266d151-5b65-47c1-8d75-d54e1423e6bc)
 
  - MM2RandoLib>MM2RandoLib.csproj - add "Embedded Resource" code (copy/paste/change)
+ EmbeddedResource Include="Resources\SpritePatches\Environment\BossDoors\BossDoors_Example.ips" /
 ![image](https://github.com/user-attachments/assets/6ae9779f-4066-4358-9f47-ad507c584bc5)
 
 
@@ -538,9 +549,10 @@ The Following sections should all be the same process, with different paths
 
  - MM2RandoLib>Resources>SpritePatches>MenuAndTransitionScreens - add ips patch
  - MM2RandoLib>MM2RandoLib.csproj - add "None Remove" code (copy/paste/change)
+None Remove="Resources\SpritePatches\MenusAndTransitionScreens\CastleScreen\Castle_Example.ips" /
 ![Menus](https://github.com/user-attachments/assets/323f92d6-f369-4e36-a047-782ff3762b8d)
 
- - MM2RandoLib>MM2RandoLib.csproj - add "Embedded Resource" code (copy/paste/change)
+ - MM2RandoLib>MM2RandoLib.csproj - add "Embedded Resource" code (copy/paste/change)EmbeddedResource Include="Resources\SpritePatches\MenusAndTransitionScreens\CastleScreen\Castle_Example.ips" /
 ![image](https://github.com/user-attachments/assets/4794689a-0262-4f6e-a912-278c32d5ef1c)
 
 
@@ -549,9 +561,11 @@ The Following sections should all be the same process, with different paths
 
  - MM2RandoLib>Resources>SpritePatches>Other - add ips patch
  - MM2RandoLib>MM2RandoLib.csproj - add "None Remove" code (copy/paste/change)
+None Remove="Resources\SpritePatches\Other\Example.ips" /
 ![Other](https://github.com/user-attachments/assets/de32ca8c-3d06-40ac-8b96-19f4ac06ff80)
 
  - MM2RandoLib>MM2RandoLib.csproj - add "Embedded Resource" code (copy/paste/change)
+EmbeddedResource Include="Resources\SpritePatches\Other\Example.ips" /
 ![image](https://github.com/user-attachments/assets/ca92c9f1-4c7d-4a01-b2ee-171953d020a0)
 
 
@@ -560,9 +574,11 @@ The Following sections should all be the same process, with different paths
 
  - MM2RandoLib>Resources>SpritePatches>Pickups - add ips patch
  - MM2RandoLib>MM2RandoLib.csproj - add "None Remove" code (copy/paste/change)
+None Remove="Resources\SpritePatches\Pickups\HealthAndWeaponEnergy\HealthAndWeaponEnergy_Example.ips" /
 ![Pickups](https://github.com/user-attachments/assets/a6cf8a6d-6605-4390-bc77-bb4614f22943)
 
  - MM2RandoLib>MM2RandoLib.csproj - add "Embedded Resource" code (copy/paste/change)
+EmbeddedResource Include="Resources\SpritePatches\Pickups\HealthAndWeaponEnergy\HealthAndWeaponEnergy_Example.ips" /
 ![image](https://github.com/user-attachments/assets/c1ffdeff-d2a4-4ab2-bd5c-0c2cd91714e2)
 
 
@@ -571,9 +587,11 @@ The Following sections should all be the same process, with different paths
 
  - MM2RandoLib>Resources>SpritePatches>Weapons - add ips patch
  - MM2RandoLib>MM2RandoLib.csproj - add "None Remove" code (copy/paste/change)
+None Remove="Resources\SpritePatches\Weapons\AirShooter\AirShooter_Example.ips" /
 ![Weapons](https://github.com/user-attachments/assets/eb034cbb-e3b4-41d0-a591-421641ed639f)
 
  - MM2RandoLib>MM2RandoLib.csproj - add "Embedded Resource" code (copy/paste/change)
+EmbeddedResource Include="Resources\SpritePatches\Weapons\AirShooter\AirShooter_Example.ips" /
 ![image](https://github.com/user-attachments/assets/8a61345d-a606-4def-bb1f-838ace966a83)
 
 
