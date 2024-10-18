@@ -464,7 +464,6 @@ Using the Solution Explorer, you will want to navigate to what you are adding, a
 EmbeddedResource Include="Resources\SpritePatches\Characters\Example\PlayerCharacter_Example.ips" /
 ![image](https://github.com/user-attachments/assets/bc72ed8f-28cc-486e-8a36-c13959bb6bd2)
 
-
  - MM2RandoLib>Settings>Options>PlayerSpriteOption.cs - add code (copy/paste/change)
 ![Character2](https://github.com/user-attachments/assets/295a22f3-d6df-4b74-a0de-dcf22ff37c57)
 
@@ -479,11 +478,17 @@ EmbeddedResource Include="Resources\SpritePatches\Characters\Example\PlayerChara
 
 
 ### Adding Hud Elements (Health and Weapon Energy bars)
- - MM2RandoLib>Utilities>MiscHacks - add code (copy/paste/change)
+ 
  - MM2RandoLib>Resources>SpritePatches>HudElements - add ips patch
- - MM2RandoLib>Properties>HudElementResources.Designer.cs - add code (copy/paste/change)
- - MM2RandoLib>Properties>HudElementResources.resx  - Add Resource -upload ips patch
+ - MM2RandoLib>MM2RandoLib.csproj - add "None Remove" code (copy/paste/change)
+![image](https://github.com/user-attachments/assets/24298422-e46f-4470-8a9b-08a1f937e1fa)
+
+ - MM2RandoLib>MM2RandoLib.csproj - add "Embedded Resource" code (copy/paste/change)
+![image](https://github.com/user-attachments/assets/7c9ed4e8-9b57-4a9c-adc9-7da9a3ee7fa6)
+
  - MM2RandoLib>Settings>Options>HudElementOption - add code (copy/paste/change)
+![image](https://github.com/user-attachments/assets/7fd459ce-340b-4c8d-a69a-d624a0d34450)
+
 
 ### Adding Fonts 
 
