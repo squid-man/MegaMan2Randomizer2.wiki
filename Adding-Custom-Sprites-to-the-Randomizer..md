@@ -456,12 +456,12 @@ Using the Solution Explorer, you will want to navigate to what you are adding, a
 
  - MM2RandoLib>MM2RandoLib.csproj - add "None Remove" code (copy/paste/change)
 
- <None Remove="Resources\SpritePatches\Characters\Example\PlayerCharacter_Example.ips" />
+ None Remove="Resources\SpritePatches\Characters\Example\PlayerCharacter_Example.ips" /
 ![Character1](https://github.com/user-attachments/assets/a23ee51a-7cc9-4a1a-b5db-4f622a85890a)
 
 - MM2RandoLib>MM2RandoLib.csproj - add "Embedded Resource" code (copy/paste/change)
 
-<EmbeddedResource Include="Resources\SpritePatches\Characters\Example\PlayerCharacter_Example.ips" />
+EmbeddedResource Include="Resources\SpritePatches\Characters\Example\PlayerCharacter_Example.ips" /
 ![image](https://github.com/user-attachments/assets/bc72ed8f-28cc-486e-8a36-c13959bb6bd2)
 
 
