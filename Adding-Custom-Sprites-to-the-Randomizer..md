@@ -454,8 +454,16 @@ Using the Solution Explorer, you will want to navigate to what you are adding, a
  - MM2RandoLib>Resources>SpritePatches>Characters - add ips patch
 ![RandoEditInstructions](https://github.com/user-attachments/assets/fe6b2911-8e59-4445-8af1-e504f26753ad)
 
- - MM2RandoLib>MM2RandoLib.csproj - add code (copy/paste/change)
+ - MM2RandoLib>MM2RandoLib.csproj - add "None Remove" code (copy/paste/change)
+
+ <None Remove="Resources\SpritePatches\Characters\Example\PlayerCharacter_Example.ips" />
 ![Character1](https://github.com/user-attachments/assets/a23ee51a-7cc9-4a1a-b5db-4f622a85890a)
+
+- MM2RandoLib>MM2RandoLib.csproj - add "Embedded Resource" code (copy/paste/change)
+
+<EmbeddedResource Include="Resources\SpritePatches\Characters\Example\PlayerCharacter_Example.ips" />
+![image](https://github.com/user-attachments/assets/bc72ed8f-28cc-486e-8a36-c13959bb6bd2)
+
 
  - MM2RandoLib>Settings>Options>PlayerSpriteOption.cs - add code (copy/paste/change)
 ![Character2](https://github.com/user-attachments/assets/295a22f3-d6df-4b74-a0de-dcf22ff37c57)
