@@ -5,8 +5,7 @@ This page describes the options system through which randomization options are d
 There are a couple primary goals of the options system that dictated how it was designed:
 1. __Zero marginal cost__. Adding new options should require minimal new code, and to the greatest extent possible if a feature is needed by most or all options (e.g. it appears in the UI, it's saved and loaded, etc.), it should be done for you with _no_ per-option code.
 1. __Strong references__. The IDE should be able to recognize all options and their types. It should be able to provide autocomplete and it should be able to update all references to an option if the option's name changes. While this was fully achieved in code, the IDE is not able to identify references in AXAML files, so if options are moved or renamed references in those files must be updated manually.
-
-Note that the original concept for the new options system was larger and more expansive, and a number of more specific key goals have been left for later phases of implementation.
+1. __All in one place__. Options with simple effects should have simple code to implement them, all consolidated in a single place. There should be no need for simple options to have implementations spanning multiple source files or code in obscure locations that must be searched for, everything should be at the option definition itself.
 
 # Options Design
 
@@ -69,6 +68,26 @@ There are several useful attributes that may be applied to options, with more co
 - `Tooltip`, if present, provides the text for the tooltip for the option.
 - `SaveOption` specifies whether an option should be saved between runs, or whether the option should restore its default value each time the randomizer is loaded. By default options are saved and loaded.
 - `CreateControl` and `NoCreateControl` specify whether controls for the option should be auto-generated in the UI. By default options will have controls created. If disabled, the option will either require a custom UI implementation or not appear in the UI at all.
+
+### Action Attributes
+
+A number of additional attributes allow options with simple effects to be implemented though attributes alone with no additional code required, at least on the randomizer side. These attributes are not unique, and any number of attributes (and for most attributes any number of the same attribute) may be specified for a single option. These fall into 2 categories.
+
+#### Option attributes
+
+Option attributes are applied at the option level.
+
+- `DefineValueSymbol` defines an assembly symbol with the numeric value of the option in the `mm2r.inc` file. This symbol may then be referenced in the various assembly modules.
+- `WriteValueToRom` writes the numeric value of the option to a byte in the ROM at the specified file offset. This is similar to `DefineValueSymbol`, but allows data in the ROM to be modified without a corresponding assembly module.
+
+#### Value attributes
+
+Value attributes are applied when the option they are applied to has a value specified by the `OptionValue` attribute property. For convenience, if `OptionValue` is left null for a boolean option, the action attribute will be applied when the option is true.
+
+- `DefineSymbol` `.define`s an assembly symbol in the `mm2r.inc` file. The symbol may optionally be given a value with the `Value` property, else the symbol will be defined with no value and can only be used with `.ifdef`.
+- `AssembleFile` adds an assembly module to ROM. The module path is relative to `Resources.Asm`. As a rule of thumb, modules for options should go in the `Resources.Asm.Options` directory.
+- `PatchRom` writes the specified byte(s) to the ROM at the specified location. The byte(s) may either be a single byte, a byte array, or a hex string.
+- `ApplyOneIpsPerDir` takes a path to a subdirectory of the `Resources` directory and for each directory in it randomly selects 1 IPS file to apply. If the `AllowNone` property is true (the default) it is possible for none of the IPS in each directory to be selected, and no IPS will be applied for that directory. If the `RebaseIps` property is true, patches in each IPS in the common bank will be relocated to the expanded ROM's common bank (the IPS is made for vanilla MM2); if false, patches will not be relocated (the IPS is specific to MM2R); if unspecified, patches to the common bank will be relocated only if the no patch in the IPS falls outside the bounds of the vanilla ROM.
 
 # Options Presets
 
