@@ -73,14 +73,14 @@ There are several useful attributes that may be applied to options, with more co
 
 A number of additional attributes allow options with simple effects to be implemented though attributes alone with no additional code required, at least on the randomizer side. These attributes are not unique, and any number of attributes (and for most attributes any number of the same attribute) may be specified for a single option. These fall into 2 categories.
 
-#### Option attributes
+#### Option Attributes
 
 Option attributes are applied at the option level.
 
 - `DefineValueSymbol` defines an assembly symbol with the numeric value of the option in the `mm2r.inc` file. This symbol may then be referenced in the various assembly modules.
 - `WriteValueToRom` writes the numeric value of the option to a byte in the ROM at the specified file offset. This is similar to `DefineValueSymbol`, but allows data in the ROM to be modified without a corresponding assembly module.
 
-#### Value attributes
+#### Value Attributes
 
 Value attributes are applied when the option they are applied to has a value specified by the `OptionValue` attribute property. For convenience, if `OptionValue` is left null for a boolean option, the action attribute will be applied when the option is true.
 
